@@ -77,10 +77,14 @@ Recommended: A: <short name>
 ```
 
 Follow the `plannotator` skill's rules for question blocks: `:::question-multi` when several choices
-can hold together, `:::question-text` when the answer is open. Use a table only when the options
-differ along more than one line each; two short options read fine as a list. Keep it plain: the user
-is switching in from other work, so name things by what they do, not by internal identifiers, and
-introduce any term the decision depends on.
+can hold together, `:::question-text` when the answer is open. Keep each choice label to its letter
+and short name, as in the example; the detail belongs in the table and the context. Copy each
+recommended label exactly onto the `Recommended:` line (on `:::question-multi`, joined as
+`A: <short name>, B: <short name> and C: <short name>`). Plannotator shows a text that matches no
+label as an extra choice, so a paraphrase repeats your recommendation as a separate option. Use a
+table only when the options differ along more than one line each; two short options read fine as a
+list. Keep it plain: the user is switching in from other work, so name things by what they do, not by
+internal identifiers, and introduce any term the decision depends on.
 
 ## 3. Settle it in rounds
 
