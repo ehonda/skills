@@ -60,7 +60,8 @@ things involved. This is what makes the abstract choice decidable.>
 already ran.">
 
 **Recommendation: A.** <Why, in terms the user weighs: how often the case occurs, effort now versus
-later, what stays reversible. If a reviewer or an earlier step recommended differently, say why.>
+later, what stays reversible and, where the options differ in strictness, what the stricter one would
+reject or stop. If a reviewer or an earlier step recommended differently, say why.>
 
 [Source](<link to the thread, spec section or file the decision came from>)
 
@@ -81,10 +82,13 @@ can hold together, `:::question-text` when the answer is open. Keep each choice 
 and short name, as in the example; the detail belongs in the table and the context. Copy each
 recommended label exactly onto the `Recommended:` line (on `:::question-multi`, joined as
 `A: <short name>, B: <short name> and C: <short name>`). Plannotator shows a text that matches no
-label as an extra choice, so a paraphrase repeats your recommendation as a separate option. Use a
-table only when the options differ along more than one line each; two short options read fine as a
-list. Keep it plain: the user is switching in from other work, so name things by what they do, not by
-internal identifiers, and introduce any term the decision depends on.
+label as an extra choice, so a paraphrase repeats your recommendation as a separate option. When the
+options differ in how strict they are, say what the stricter one would reject or stop that the
+looser one lets through, as a case in the scenario. A stricter option is not the safe default: what
+it blocks is a cost too, and the user cannot weigh it unless you name it. Use a table only when the
+options differ along more than one line each; two short options read fine as a list. Keep it
+plain: the user is switching in from other work, so name things by what they do, not by internal
+identifiers, and introduce any term the decision depends on.
 
 ## 3. Settle it in rounds
 
